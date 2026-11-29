@@ -194,22 +194,22 @@
      {
       "id": "A7-2番目",
       "label": "2番目",
-      "group": "古い順"
+      "group": ""
      },
      {
       "id": "A7-6番目",
       "label": "6番目",
-      "group": "古い順"
+      "group": ""
      },
      {
       "id": "A7-10番目",
       "label": "10番目",
-      "group": "古い順"
+      "group": ""
      },
      {
       "id": "A7-14番目",
       "label": "14番目",
-      "group": "古い順"
+      "group": ""
      }
     ]
    },
@@ -788,6 +788,7 @@
      }
     ]
    }
-  ]
+  ],
+  "kaisetsu": "kaisetsu.html"
  }
 }
