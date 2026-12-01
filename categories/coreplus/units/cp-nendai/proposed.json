@@ -1,0 +1,10 @@
+{
+ "unit": "cp-nendai",
+ "id": "2026-12-01-seigo-cp-nendai-ambiguous",
+ "source": "解いた用紙の赤ペン読み取り（決めきれなかった2問: 69＝丸と✓が重なる／85＝丸はあるが鉛筆は1871に見える）",
+ "created": "2026-12-01",
+ "grades": {
+  "ND-069": true,
+  "ND-085": false
+ }
+}

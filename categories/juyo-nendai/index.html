@@ -93,7 +93,8 @@
   <header class="header">
     <a class="back-link" href="../../index.html">← 社会v2へ</a>
     <h1 class="header-title">🗓️ 重要年代150問</h1>
-    <button class="print-btn" id="btn-print">🖨 B4で印刷</button>
+    <a class="back-link" style="margin-left:auto" id="link-seigo" href="../../index.html">✅ 正誤を記録</a>
+    <button class="print-btn" style="margin-left:0" id="btn-print">🖨 B4で印刷</button>
   </header>
 
   <div class="tabbar">
@@ -180,6 +181,12 @@ document.getElementById("btn-print").addEventListener("click", () => {
   document.getElementById("print-img").src = PRINT_IMG[mode];
   setTimeout(() => window.print(), 60);
 });
+
+// 正誤表つきの単元（コアプラス cp-nendai）へ。ユーザーが分かればその単元を直接開く
+try {
+  const u = localStorage.getItem("study-user");
+  if (u) document.getElementById("link-seigo").href = "../../index.html#" + encodeURIComponent(u) + "/coreplus/cp-nendai";
+} catch (e) {}
 
 fetch("quiz-data.json")
   .then(r => r.json())
