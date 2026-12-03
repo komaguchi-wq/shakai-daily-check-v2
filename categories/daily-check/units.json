@@ -1201,5 +1201,14 @@
     "xyzCount": 175,
     "pageRegionCounts": {},
     "xyzPrimary": true
+  },
+  {
+    "id": "漢字番付-公民",
+    "title": "漢字番付〈公民編〉（公民用語を漢字で書く46語）",
+    "subject": "6年社会 漢字番付",
+    "pageCount": 1,
+    "totalRegions": 0,
+    "sectionRegions": {},
+    "xyzCount": 46
   }
 ]
