@@ -904,5 +904,24 @@
    "1": 38,
    "2": 33
   }
+ },
+ {
+  "id": "WS-33",
+  "title": "WS-33 入試総合演習 統計でみる日本の産業",
+  "subject": "Weekly SapiX",
+  "pageCount": 2,
+  "totalRegions": 65,
+  "sectionRegions": {
+   "kakunin": 65
+  },
+  "sectionPages": {
+   "1": "kakunin",
+   "2": "kakunin"
+  },
+  "xyzCount": 95,
+  "pageRegionCounts": {
+   "1": 41,
+   "2": 24
+  }
  }
 ]
