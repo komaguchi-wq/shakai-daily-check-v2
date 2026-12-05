@@ -891,7 +891,8 @@
       "wsj_a_07.jpg",
       "wsj_a_08.jpg",
       "wsj_a_09.jpg"
-    ]
+    ],
+    "kaisetsu": "kaisetsu.html"
   },
   "wctest": {
     "label": "ウィークリーチェック（WS-32の確認）",
@@ -1041,6 +1042,8 @@
     ],
     "generatedBy": "_scratch/ws33/make_wctest.py",
     "generatedAt": "2026-12-05",
-    "note": "統合スキャン idx16（実施済み・赤採点 88/100）の赤を除去し解答らん（左右2表）を白塗り・鉛筆のメモと名前を白塗り。解答は別紙①の解答表（idx18）。1 は 14問・2 は 11問の各4点"
-  }
+    "note": "統合スキャン idx16（実施済み・赤採点 88/100）の赤を除去し解答らん（左右2表）を白塗り・鉛筆のメモと名前を白塗り。解答は別紙①の解答表（idx18）。1 は 14問・2 は 11問の各4点",
+    "kaisetsu": "kaisetsu_wctest.html"
+  },
+  "chishikiKaisetsu": "kaisetsu_chishiki.html"
 }
