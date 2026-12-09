@@ -83,25 +83,82 @@ td.term { width: 40%; border-left: 1px dashed #d1d1d6; font-weight: 700; font-si
 }
 .cover .ans:not(.shown) rt { visibility: hidden; }
 
-/* ===== 解説 ===== */
-.kcard {
-  background: #fff; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.08);
-  padding: 14px 16px 12px; margin-bottom: 12px;
+/* ===== 正答率の絞り込み（全アプリ共通の4分類） ===== */
+.modebar { display: flex; gap: 6px; padding: 8px 12px 0; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.mode-btn {
+  flex-shrink: 0; padding: 7px 12px; border: 1px solid #cfcfd4; border-radius: 9px;
+  background: #fff; font-size: 12.5px; font-weight: 700; color: #3a3a3c; cursor: pointer; white-space: nowrap;
 }
-.kcard-head { display: table; width: 100%; }
-.kcard-no { display: table-cell; width: 40px; color: #8e8e93; font-size: 13px; font-weight: 700; vertical-align: middle; }
-.kcard-term { display: table-cell; font-size: 19px; font-weight: 700; line-height: 2; vertical-align: middle; }
+.mode-btn .cnt { margin-left: 6px; font-size: 11.5px; color: #8e8e93; }
+.mode-btn.active { background: #ff9500; border-color: #ff9500; color: #fff; }
+.mode-btn.active .cnt { color: #fff; }
+.empty { margin: 30px 10px; text-align: center; color: #8e8e93; font-size: 15px; }
+
+/* ○×の記録 */
+td.no .n { display: block; }
+.st { display: block; line-height: 1.2; }
+.rate { display: inline-block; min-width: 30px; padding: 1px 4px; border-radius: 4px; font-size: 10.5px; font-weight: 700; color: #fff; }
+.rate.good { background: #34c759; }
+.rate.low { background: #f5b400; }
+.rate.none { background: #c7c7cc; }
+.tally { display: block; font-size: 9.5px; color: #8e8e93; font-weight: 600; white-space: nowrap; }
+td.rec { width: 104px; white-space: nowrap; text-align: center; padding-left: 4px !important; padding-right: 6px !important; }
+.rec-btn {
+  width: 42px; height: 42px; margin: 0 2px; border-radius: 50%; border: 2px solid; background: #fff;
+  font-size: 20px; font-weight: 700; cursor: pointer; line-height: 1; padding: 0;
+}
+.rec-btn.ok { color: #e0245e; border-color: #f3a6bd; }
+.rec-btn.ng { color: #1d6fe0; border-color: #a9c8f5; }
+.rec-btn:active { transform: scale(.92); }
+tr.just-ok td { background: #fff1f5; }
+tr.just-ng td { background: #eef5ff; }
+tr.just-ok .rec-btn.ok { background: #e0245e; color: #fff; border-color: #e0245e; }
+tr.just-ng .rec-btn.ng { background: #1d6fe0; color: #fff; border-color: #1d6fe0; }
+
+/* ===== 解説（シートごとの色＋ブロックごとの色） ===== */
+.s1 { --sc: #1d6fe0; --sbg: #eaf2ff; }
+.s2 { --sc: #7a4fd0; --sbg: #f1ebff; }
+.s3 { --sc: #0a9a8c; --sbg: #e3f7f4; }
+.s4 { --sc: #e0622a; --sbg: #fff0e6; }
+.sec-title.s1, .sec-title.s2, .sec-title.s3, .sec-title.s4 { border-left-color: var(--sc); color: var(--sc); }
+.kcard {
+  background: #fff; border-radius: 12px; box-shadow: 0 1px 5px rgba(0,0,0,.1);
+  margin-bottom: 16px; overflow: hidden; border-top: 5px solid var(--sc);
+}
+.kcard-head { display: table; width: 100%; background: var(--sbg); padding: 8px 14px; }
+.kcard-no {
+  display: table-cell; width: 46px; vertical-align: middle;
+}
+.kcard-no b {
+  display: inline-block; min-width: 32px; height: 32px; line-height: 32px; text-align: center;
+  border-radius: 16px; background: var(--sc); color: #fff; font-size: 14px; font-weight: 800;
+}
+.kcard-term { display: table-cell; font-size: 20px; font-weight: 800; line-height: 2; vertical-align: middle; color: var(--sc); }
+.kcard-st { display: table-cell; width: 70px; text-align: right; vertical-align: middle; }
+.kcard-st .tally { display: inline-block; margin-left: 4px; }
 .kcard-q {
-  margin: 8px 0 0; padding: 8px 10px; background: #f5f5f8; border-radius: 6px;
+  margin: 12px 14px 0; padding: 9px 12px; background: #f3f4f8; border-radius: 8px; border-left: 4px solid #8e8e93;
   font-size: 13.5px; line-height: 1.7; color: #48484a;
 }
-.kcard-q b { display: inline-block; margin-right: 6px; font-size: 11.5px; color: #fff; background: #8e8e93; border-radius: 4px; padding: 0 6px; font-weight: 700; }
-.kcard-k { margin: 10px 0 0; font-size: 16px; line-height: 1.9; }
+.kcard-q b { display: block; font-size: 11.5px; color: #6e6e73; margin-bottom: 2px; }
+.lbl { display: block; font-size: 12px; margin-bottom: 3px; letter-spacing: .03em; }
+.kcard-k { margin: 12px 14px 0; padding: 10px 12px; font-size: 16px; line-height: 1.95; background: #fffdf4; border-radius: 8px; border-left: 4px solid #ffcc00; }
+.kcard-k .lbl { color: #b98900; }
 .kcard-p {
-  margin: 10px 0 0; padding: 8px 10px; border-left: 4px solid #34c759; background: #f1fbf3;
-  font-size: 14.5px; line-height: 1.75;
+  margin: 12px 14px 14px; padding: 10px 12px; border-left: 4px solid #34c759; background: #eefbf1; border-radius: 8px;
+  font-size: 14.5px; line-height: 1.8;
 }
-.kcard-p b { color: #1e8e3e; margin-right: 6px; }
+.kcard-p .lbl { color: #1e8e3e; }
+.mk { background: linear-gradient(transparent 55%, #ffe680 55%); font-weight: 700; }
+.tw { color: #d4380d; font-weight: 800; }
+.kfigs { margin: 12px 14px 0; font-size: 0; text-align: center; }
+.kfig { display: inline-block; vertical-align: top; margin: 0; width: 100%; padding: 0 4px 6px; }
+.kfig.dg { max-width: 640px; }
+.kfig.one { max-width: 520px; }
+.kfig.half { width: 50%; }
+.kfig img { display: block; width: 100%; height: auto; max-height: 360px; object-fit: contain; border-radius: 8px; border: 1px solid #e0e0e6; background: #fff; }
+.kfig figcaption { font-size: 12.5px; line-height: 1.5; color: #3a3a3c; margin-top: 4px; text-align: left; }
+.credit { display: block; font-size: 9.5px; color: #a0a0a6; }
 
 /* ===== 印刷（A4縦・物理mm・block／table だけで組む） ===== */
 #print-head { display: none; }
@@ -109,7 +166,9 @@ td.term { width: 40%; border-left: 1px dashed #d1d1d6; font-weight: 700; font-si
   @page { size: A4 portrait; margin: 10mm 10mm 10mm 14mm; }
   html, body { background: #fff; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  .header, .tabbar, .toolbar, .hint { display: none !important; }
+  .header, .tabbar, .toolbar, .hint, .modebar, td.rec, .tally { display: none !important; }
+  td.no .st { display: none; }
+  tr.just-ok td, tr.just-ng td { background: none; }
   #print-head { display: block; font-size: 11pt; font-weight: 700; margin: 0 0 2mm; }
   .list { max-width: none; margin: 0; padding: 0; }
   .sec-title { font-size: 10pt; margin: 3mm 0 1.5mm; break-after: avoid; page-break-after: avoid; }
@@ -121,9 +180,18 @@ td.term { width: 40%; border-left: 1px dashed #d1d1d6; font-weight: 700; font-si
   .blank { height: 7mm; border-bottom: 0.3mm solid #555; }
   .cover .ans:not(.shown) { color: var(--ans); background: none; }
   .cover .ans:not(.shown) rt { visibility: visible; }
-  .kcard { box-shadow: none; border: 0.3mm solid #999; border-radius: 1.5mm; padding: 2.5mm 3mm; margin-bottom: 2.5mm; break-inside: avoid; page-break-inside: avoid; }
+  .kcard { box-shadow: none; border: 0.3mm solid #999; border-top: 1.2mm solid var(--sc); border-radius: 1.5mm; margin-bottom: 3mm; break-inside: avoid; page-break-inside: avoid; }
+  .kcard-head { padding: 1mm 3mm; }
+  .kcard-q, .kcard-k, .kcard-p, .kfigs { margin-left: 3mm; margin-right: 3mm; }
+  .kcard-p { margin-bottom: 2.5mm; }
+  .kfig img { max-height: 60mm; }
+  .kfig figcaption { font-size: 8pt; }
+  .kcard-st { display: none; }
   .kcard-term { font-size: 12pt; line-height: 1.8; }
   .kcard-q { font-size: 8.5pt; line-height: 1.5; margin-top: 1mm; padding: 1.2mm 2mm; }
   .kcard-k { font-size: 10pt; line-height: 1.65; margin-top: 1.5mm; }
   .kcard-p { font-size: 9pt; line-height: 1.55; margin-top: 1.5mm; padding: 1.2mm 2mm; }
 }
+
+.mode-a td.desc { width: auto; }
+.mode-a td.term { width: 30%; }
