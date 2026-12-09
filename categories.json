@@ -47,5 +47,12 @@
     "icon": "🗓️",
     "description": "できごと⇔年代の一問一答（できごと/年代/解答）",
     "url": "categories/juyo-nendai/index.html"
+  },
+  {
+    "id": "juudai-news-2027",
+    "name": "2027重大ニュース",
+    "icon": "📰",
+    "description": "2026年の時事用語 一問一答83語（説明→単語／単語→説明／解説）",
+    "url": "categories/juudai-news-2027/index.html"
   }
 ]
