@@ -1210,5 +1210,26 @@
     "totalRegions": 0,
     "sectionRegions": {},
     "xyzCount": 46
+  },
+  {
+    "id": "640-34",
+    "title": "公民用語のまとめ①　日本国憲法",
+    "subject": "6年社会 デイリーサピックス",
+    "pageCount": 3,
+    "totalRegions": 0,
+    "sectionRegions": {},
+    "sectionPages": {},
+    "xyzCount": 200,
+    "pageRegionCounts": {},
+    "xyzPrimary": true
+  },
+  {
+    "id": "漢字番付-歴史",
+    "title": "漢字番付〈歴史編〉（歴史用語を漢字で書く46マス）",
+    "subject": "6年社会 漢字番付",
+    "pageCount": 1,
+    "totalRegions": 0,
+    "sectionRegions": {},
+    "xyzCount": 46
   }
 ]
