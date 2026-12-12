@@ -923,5 +923,26 @@
    "1": 41,
    "2": 24
   }
+ },
+ {
+  "id": "WS-34",
+  "title": "WS-34 入試総合演習 歴史のつながり",
+  "subject": "Weekly SapiX",
+  "pageCount": 3,
+  "totalRegions": 121,
+  "sectionRegions": {
+   "kakunin": 121
+  },
+  "sectionPages": {
+   "1": "kakunin",
+   "2": "kakunin",
+   "3": "kakunin"
+  },
+  "xyzCount": 91,
+  "pageRegionCounts": {
+   "1": 38,
+   "2": 40,
+   "3": 43
+  }
  }
 ]
