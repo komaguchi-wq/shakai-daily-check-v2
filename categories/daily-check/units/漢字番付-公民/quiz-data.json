@@ -7,7 +7,8 @@
  "xyz": {
   "label": "漢字番付",
   "questionPages": [
-   "q_01.jpg"
+   "q_01.jpg",
+   "q_02.jpg"
   ],
   "answerPages": [
    "a_01.jpg",
