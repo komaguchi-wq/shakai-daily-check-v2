@@ -1231,5 +1231,26 @@
     "totalRegions": 0,
     "sectionRegions": {},
     "xyzCount": 46
+  },
+  {
+    "id": "640-35",
+    "title": "公民用語のまとめ②　三権分立・地方自治・その他",
+    "subject": "6年社会 デイリーサピックス",
+    "pageCount": 6,
+    "totalRegions": 0,
+    "sectionRegions": {},
+    "sectionPages": {},
+    "xyzCount": 192,
+    "pageRegionCounts": {},
+    "xyzPrimary": true
+  },
+  {
+    "id": "漢字番付-地理",
+    "title": "漢字番付〈地理編〉（地理用語を漢字で書く46マス）",
+    "subject": "6年社会 漢字番付",
+    "pageCount": 1,
+    "totalRegions": 0,
+    "sectionRegions": {},
+    "xyzCount": 46
   }
 ]
