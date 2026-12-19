@@ -935,7 +935,8 @@
      "kxyz_a_06.jpg"
     ]
    }
-  ]
+  ],
+  "kaisetsu": "kaisetsu.html"
  },
  "dctest": {
   "label": "デイリーチェック（640-34の確認）",
@@ -1130,7 +1131,8 @@
    }
   ],
   "generatedBy": "_scratch/rebuild_640_35_cpdc.py + finish_640_35.py",
-  "generatedAt": "2026-12-19"
+  "generatedAt": "2026-12-19",
+  "kaisetsu": "kaisetsu_dctest.html"
  },
  "cptest": {
   "label": "コアプラス確認テスト 640-35",
@@ -1207,7 +1209,8 @@
    }
   ],
   "generatedBy": "_scratch/rebuild_640_35_cpdc.py + finish_640_35.py",
-  "generatedAt": "2026-12-19"
+  "generatedAt": "2026-12-19",
+  "kaisetsu": "kaisetsu_cptest.html"
  },
  "imageBase": "https://komaguchi-wq.github.io/shakai-daily-check-v2-images-02/daily-check/640-35/"
 }
