@@ -587,6 +587,18 @@ function renderUnits() {
   unitsList.forEach(unit => {
     const card = document.createElement("div");
     card.className = "unit-card";
+    // 独立ページへ飛ぶ単元（2027重大ニュースの一問一答カードなど・units.json の url）
+    if (unit.url) {
+      card.innerHTML = `
+      <div class="unit-card-info">
+        <div class="unit-card-title">${unit.title}</div>
+        <div class="unit-card-subtitle">${unit.subject || ""}</div>
+      </div>
+      <div class="unit-card-stats"><div class="unit-card-detail">ひらく ›</div></div>`;
+      card.addEventListener("click", () => { location.href = unit.url; });
+      list.appendChild(card);
+      return;
+    }
     if (isXyzOnlyUnit(unit)) card.classList.add("unit-card-xyz");   // 正誤表のみ単元（クリックでモード選択へ直行）
     const st = unitBarStats(unit);
     const donePct = st.total > 0 ? Math.round(st.attempted / st.total * 100) + "%" : "---";

@@ -1,0 +1,48 @@
+[
+ {
+  "id": "一問一答カード",
+  "title": "時事用語 一問一答カード（83語）",
+  "subject": "説明→単語／単語→説明／解説（別ページでひらく）",
+  "url": "https://komaguchi-wq.github.io/juudai-news-2027/",
+  "pageCount": 0,
+  "totalRegions": 0,
+  "sectionRegions": {},
+  "xyzCount": 0
+ },
+ {
+  "id": "予想問題-政治経済",
+  "title": "憲法公布80年／昭和改元100年（冊子 p.102〜109）",
+  "subject": "2027年中学入試 重大ニュース 予想問題",
+  "pageCount": 8,
+  "totalRegions": 0,
+  "sectionRegions": {},
+  "xyzCount": 33
+ },
+ {
+  "id": "予想問題-国際",
+  "title": "近年の世界のできごと／アメリカ建国250年（冊子 p.110〜117）",
+  "subject": "2027年中学入試 重大ニュース 予想問題",
+  "pageCount": 8,
+  "totalRegions": 0,
+  "sectionRegions": {},
+  "xyzCount": 33
+ },
+ {
+  "id": "予想問題-時事総合",
+  "title": "「4」にまつわるニュース（冊子 p.118〜125）",
+  "subject": "2027年中学入試 重大ニュース 予想問題",
+  "pageCount": 8,
+  "totalRegions": 0,
+  "sectionRegions": {},
+  "xyzCount": 33
+ },
+ {
+  "id": "予想問題-理科",
+  "title": "気象／天体／地震（冊子 p.126〜131）",
+  "subject": "2027年中学入試 重大ニュース 予想問題",
+  "pageCount": 6,
+  "totalRegions": 0,
+  "sectionRegions": {},
+  "xyzCount": 44
+ }
+]
