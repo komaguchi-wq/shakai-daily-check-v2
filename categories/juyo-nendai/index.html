@@ -84,8 +84,10 @@
   @media print {
     @page { size: B4 landscape; margin: 0; }
     .header, .tabbar, .toolbar, .sheet-wrap { display: none !important; }
-    #print-area { display: block; }
-    #print-img { display: block; width: 364mm; height: auto; }
+    /* ★2026-12-24 幅 364mm 固定だと、印刷ダイアログの余白を「最小」「既定」にしたとき2枚目（白紙）が出た。
+       幅100%＋縦横比の箱（1000/690）にして画像を contain で収める＝余白 0〜8mm のどれでも1枚 */
+    #print-area { display: block; width: 100%; aspect-ratio: 1000 / 690; overflow: hidden; break-inside: avoid; page-break-inside: avoid; }
+    #print-img { display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 0; }
   }
 </style>
 </head>
