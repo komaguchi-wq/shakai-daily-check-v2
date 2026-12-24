@@ -1,0 +1,12 @@
+{
+ "unit": "公民5",
+ "id": "soshiage-公民5-20261224-kari",
+ "source": "20261224171020_001.pdf",
+ "created": "2026-12-24",
+ "retry": true,
+ "grades": {
+  "29": true,
+  "33": true,
+  "35": false
+ }
+}
