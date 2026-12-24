@@ -1,0 +1,275 @@
+{
+ "id": "地理8",
+ "title": "人口と都市と環境",
+ "category": "soshiage",
+ "pages": [],
+ "imageBase": "https://komaguchi-wq.github.io/shakai-daily-check-v2-images-02/soshiage/地理8/",
+ "xyz": {
+  "label": "総仕上げ問題",
+  "questionPages": [
+   "q_01.jpg",
+   "q_02.jpg",
+   "q_03.jpg",
+   "q_04.jpg",
+   "q_05.jpg",
+   "q_06.jpg",
+   "q_07.jpg",
+   "q_08.jpg",
+   "q_09.jpg",
+   "q_10.jpg",
+   "q_11.jpg",
+   "q_12.jpg",
+   "q_13.jpg",
+   "q_14.jpg"
+  ],
+  "answerPages": [
+   "a_01.jpg"
+  ],
+  "daimons": [
+   {
+    "id": "問",
+    "label": "1ページ",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "1",
+      "label": "1",
+      "src": [
+       "SS-01|xyz-A3-(1)①記述"
+      ],
+      "srcName": "SS-01 A3-(1)①記述"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "2ページ",
+    "qpage": 1,
+    "questions": [
+     {
+      "id": "2",
+      "label": "2",
+      "src": [
+       "SS-03|xyz-A1-(9)⑧"
+      ],
+      "srcName": "SS-03 A1-(9)⑧"
+     },
+     {
+      "id": "3",
+      "label": "3",
+      "src": [
+       "SS-03|xyz-A1-(9)え"
+      ],
+      "srcName": "SS-03 A1-(9)え"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "3ページ",
+    "qpage": 2,
+    "questions": [
+     {
+      "id": "4",
+      "label": "4",
+      "src": [
+       "kk|sfc:2023-1:shakai|2 問3"
+      ],
+      "srcName": "慶應湘南藤沢 2023 大問2 問3"
+     },
+     {
+      "id": "5",
+      "label": "5",
+      "src": [
+       "kk|sfc:2023-1:shakai|2 問4"
+      ],
+      "srcName": "慶應湘南藤沢 2023 大問2 問4"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "4ページ",
+    "qpage": 3,
+    "questions": [
+     {
+      "id": "6",
+      "label": "6",
+      "src": [
+       "kk|moshi:2026-09-27_gohan-1:shakai|2 (8)2"
+      ],
+      "srcName": "模試 2026-09-27 2 (8)2"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "5ページ",
+    "qpage": 4,
+    "questions": [
+     {
+      "id": "7",
+      "label": "7",
+      "src": [
+       "WS-25|xyz-A3-(5)1"
+      ],
+      "srcName": "WS-25 A3-(5)1"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "6ページ",
+    "qpage": 5,
+    "questions": [
+     {
+      "id": "8",
+      "label": "8",
+      "src": [
+       "SS-05|xyz-A4-(1)②"
+      ],
+      "srcName": "SS-05 A4-(1)②"
+     },
+     {
+      "id": "9",
+      "label": "9",
+      "src": [
+       "SS-05|xyz-A4-(1)③"
+      ],
+      "srcName": "SS-05 A4-(1)③"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "7ページ",
+    "qpage": 6,
+    "questions": [
+     {
+      "id": "10",
+      "label": "10",
+      "src": [
+       "kk|moshi:2026-10-18_gohan-2:shakai|1 (6)1"
+      ],
+      "srcName": "模試 2026-10-18 1 (6)1"
+     },
+     {
+      "id": "11",
+      "label": "11",
+      "src": [
+       "kk|moshi:2026-10-18_gohan-2:shakai|1 (6)2"
+      ],
+      "srcName": "模試 2026-10-18 1 (6)2"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "9ページ",
+    "qpage": 8,
+    "questions": [
+     {
+      "id": "12",
+      "label": "12",
+      "src": [
+       "kk|moshi:2026-11-03_so-shibumaku-1:shakai|3 問6(1)"
+      ],
+      "srcName": "模試 2026-11-03 3 問6(1)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "10ページ",
+    "qpage": 9,
+    "questions": [
+     {
+      "id": "13",
+      "label": "13",
+      "src": [
+       "kk|ichikawa:2022-1:shakai|3 問6"
+      ],
+      "srcName": "市川 2022 大問3 問6"
+     },
+     {
+      "id": "14",
+      "label": "14",
+      "src": [
+       "WS-31|xyz-A3-2-(10)"
+      ],
+      "srcName": "WS-31 A3-2-(10)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "11ページ",
+    "qpage": 10,
+    "questions": [
+     {
+      "id": "15",
+      "label": "15",
+      "src": [
+       "kk|sfc:2022-1:shakai|1 問1"
+      ],
+      "srcName": "慶應湘南藤沢 2022 大問1 問1"
+     },
+     {
+      "id": "16",
+      "label": "16",
+      "src": [
+       "SS-09|xyz-A1-(4)"
+      ],
+      "srcName": "SS-09 A1-(4)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "12ページ",
+    "qpage": 11,
+    "questions": [
+     {
+      "id": "17",
+      "label": "17",
+      "src": [
+       "kk|moshi:2026-12-01_monthly-12:shakai|1 (2)2"
+      ],
+      "srcName": "模試 2026-12-01 1 (2)2"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "13ページ",
+    "qpage": 12,
+    "questions": [
+     {
+      "id": "18",
+      "label": "18",
+      "src": [
+       "kk|sfc:2025-1:shakai|2 問4"
+      ],
+      "srcName": "慶應湘南藤沢 2025 大問2 問4"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "14ページ",
+    "qpage": 13,
+    "questions": [
+     {
+      "id": "19",
+      "label": "19",
+      "src": [
+       "kk|moshi:2026-10-18_gohan-2:shakai|1 (9)"
+      ],
+      "srcName": "模試 2026-10-18 1 (9)"
+     }
+    ]
+   }
+  ],
+  "kaisetsu": "kaisetsu.html"
+ }
+}

@@ -1,0 +1,330 @@
+{
+ "id": "地理4",
+ "title": "工業と資源",
+ "category": "soshiage",
+ "pages": [],
+ "imageBase": "https://komaguchi-wq.github.io/shakai-daily-check-v2-images-02/soshiage/地理4/",
+ "xyz": {
+  "label": "総仕上げ問題",
+  "questionPages": [
+   "q_01.jpg",
+   "q_02.jpg",
+   "q_03.jpg",
+   "q_04.jpg",
+   "q_05.jpg",
+   "q_06.jpg",
+   "q_07.jpg",
+   "q_08.jpg",
+   "q_09.jpg",
+   "q_10.jpg",
+   "q_11.jpg",
+   "q_12.jpg",
+   "q_13.jpg"
+  ],
+  "answerPages": [
+   "a_01.jpg",
+   "a_02.jpg"
+  ],
+  "daimons": [
+   {
+    "id": "問",
+    "label": "1ページ",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "1",
+      "label": "1",
+      "src": [
+       "SS-01|xyz-ST2-(3)①1つ目"
+      ],
+      "srcName": "SS-01 ST2-(3)①1つ目"
+     },
+     {
+      "id": "2",
+      "label": "2",
+      "src": [
+       "SS-01|xyz-ST2-(3)②"
+      ],
+      "srcName": "SS-01 ST2-(3)②"
+     },
+     {
+      "id": "3",
+      "label": "3",
+      "src": [
+       "SS-01|xyz-A2-(5)"
+      ],
+      "srcName": "SS-01 A2-(5)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "2ページ",
+    "qpage": 1,
+    "questions": [
+     {
+      "id": "4",
+      "label": "4",
+      "src": [
+       "640-26|xyz-演習2-(6)"
+      ],
+      "srcName": "640-26 演習2-(6)"
+     },
+     {
+      "id": "5",
+      "label": "5",
+      "src": [
+       "kk|moshi:2026-10-12_so-keiosfc-1:shakai|2 問5"
+      ],
+      "srcName": "模試 2026-10-12 2 問5"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "3ページ",
+    "qpage": 2,
+    "questions": [
+     {
+      "id": "6",
+      "label": "6",
+      "src": [
+       "640-29|xyz-演習1-(1)"
+      ],
+      "srcName": "640-29 演習1-(1)"
+     },
+     {
+      "id": "7",
+      "label": "7",
+      "src": [
+       "640-29|xyz-演習1-(2)"
+      ],
+      "srcName": "640-29 演習1-(2)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "4ページ",
+    "qpage": 3,
+    "questions": [
+     {
+      "id": "8",
+      "label": "8",
+      "src": [
+       "640-29|xyz-演習1-(5)"
+      ],
+      "srcName": "640-29 演習1-(5)",
+      "leadPage": 2
+     },
+     {
+      "id": "9",
+      "label": "9",
+      "src": [
+       "640-29|xyz-演習1-(6)"
+      ],
+      "srcName": "640-29 演習1-(6)",
+      "leadPage": 2
+     },
+     {
+      "id": "10",
+      "label": "10",
+      "src": [
+       "640-29|xyz-演習1-(7)"
+      ],
+      "srcName": "640-29 演習1-(7)",
+      "leadPage": 2
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "5ページ",
+    "qpage": 4,
+    "questions": [
+     {
+      "id": "11",
+      "label": "11",
+      "src": [
+       "WS-30|xyz-A1-1-(3)1"
+      ],
+      "srcName": "WS-30 A1-1-(3)1"
+     },
+     {
+      "id": "12",
+      "label": "12",
+      "src": [
+       "WS-30|xyz-A3-(6)"
+      ],
+      "srcName": "WS-30 A3-(6)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "6ページ",
+    "qpage": 5,
+    "questions": [
+     {
+      "id": "13",
+      "label": "13",
+      "src": [
+       "kk|ichikawa:2023-1:shakai|3 問5"
+      ],
+      "srcName": "市川 2023 大問3 問5"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "7ページ",
+    "qpage": 6,
+    "questions": [
+     {
+      "id": "14",
+      "label": "14",
+      "src": [
+       "640-31|xyz-演習1-(2)ア"
+      ],
+      "srcName": "640-31 演習1-(2)ア"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "8ページ",
+    "qpage": 7,
+    "questions": [
+     {
+      "id": "15",
+      "label": "15",
+      "src": [
+       "SS-09|xyz-A4-(7)"
+      ],
+      "srcName": "SS-09 A4-(7)"
+     },
+     {
+      "id": "16",
+      "label": "16",
+      "src": [
+       "640-32|xyz-演習1-(3)"
+      ],
+      "srcName": "640-32 演習1-(3)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "9ページ",
+    "qpage": 8,
+    "questions": [
+     {
+      "id": "17",
+      "label": "17",
+      "src": [
+       "kk|sfc:2024-1:shakai|2 問2"
+      ],
+      "srcName": "慶應湘南藤沢 2024 大問2 問2"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "10ページ",
+    "qpage": 9,
+    "questions": [
+     {
+      "id": "18",
+      "label": "18",
+      "src": [
+       "kk|moshi:2026-12-06_gohan-4:shakai|3 (1)1"
+      ],
+      "srcName": "模試 2026-12-06 3 (1)1"
+     },
+     {
+      "id": "19",
+      "label": "19",
+      "src": [
+       "kk|moshi:2026-12-06_gohan-4:shakai|3 (3)"
+      ],
+      "srcName": "模試 2026-12-06 3 (3)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "11ページ",
+    "qpage": 10,
+    "questions": [
+     {
+      "id": "20",
+      "label": "20",
+      "src": [
+       "kk|moshi:2026-12-06_gohan-4:shakai|3 (6)"
+      ],
+      "srcName": "模試 2026-12-06 3 (6)",
+      "leadPage": 9
+     },
+     {
+      "id": "21",
+      "label": "21",
+      "src": [
+       "kk|moshi:2026-12-06_gohan-4:shakai|3 (7)"
+      ],
+      "srcName": "模試 2026-12-06 3 (7)",
+      "leadPage": 9
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "12ページ",
+    "qpage": 11,
+    "questions": [
+     {
+      "id": "22",
+      "label": "22",
+      "src": [
+       "kk|moshi:2026-12-06_gohan-4:shakai|3 (8)2"
+      ],
+      "srcName": "模試 2026-12-06 3 (8)2",
+      "leadPage": 9
+     },
+     {
+      "id": "23",
+      "label": "23",
+      "src": [
+       "kk|moshi:2026-12-06_gohan-4:shakai|3 (14)"
+      ],
+      "srcName": "模試 2026-12-06 3 (14)",
+      "leadPage": 9
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "13ページ",
+    "qpage": 12,
+    "questions": [
+     {
+      "id": "24",
+      "label": "24",
+      "src": [
+       "SS-11|xyz-A2-(7)②X"
+      ],
+      "srcName": "SS-11 A2-(7)②X"
+     },
+     {
+      "id": "25",
+      "label": "25",
+      "src": [
+       "SS-09|xyz-A5-(6)"
+      ],
+      "srcName": "SS-09 A5-(6)"
+     }
+    ]
+   }
+  ],
+  "kaisetsu": "kaisetsu.html"
+ }
+}

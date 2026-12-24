@@ -1,0 +1,515 @@
+{
+ "id": "歴史3",
+ "title": "旧石器から平安",
+ "category": "soshiage",
+ "pages": [],
+ "imageBase": "https://komaguchi-wq.github.io/shakai-daily-check-v2-images-02/soshiage/歴史3/",
+ "xyz": {
+  "label": "総仕上げ問題",
+  "questionPages": [
+   "q_01.jpg",
+   "q_02.jpg",
+   "q_03.jpg",
+   "q_04.jpg",
+   "q_05.jpg",
+   "q_06.jpg",
+   "q_07.jpg",
+   "q_08.jpg",
+   "q_09.jpg",
+   "q_10.jpg",
+   "q_11.jpg",
+   "q_12.jpg",
+   "q_13.jpg",
+   "q_14.jpg",
+   "q_15.jpg",
+   "q_16.jpg",
+   "q_17.jpg",
+   "q_18.jpg"
+  ],
+  "answerPages": [
+   "a_01.jpg",
+   "a_02.jpg"
+  ],
+  "daimons": [
+   {
+    "id": "問",
+    "label": "1ページ",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "1",
+      "label": "1",
+      "src": [
+       "SS-01|xyz-A4-(1)"
+      ],
+      "srcName": "SS-01 A4-(1)"
+     },
+     {
+      "id": "2",
+      "label": "2",
+      "src": [
+       "SS-01|xyz-A5-(1)"
+      ],
+      "srcName": "SS-01 A5-(1)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "2ページ",
+    "qpage": 1,
+    "questions": [
+     {
+      "id": "3",
+      "label": "3",
+      "src": [
+       "SS-01|xyz-B2-(8)"
+      ],
+      "srcName": "SS-01 B2-(8)"
+     },
+     {
+      "id": "4",
+      "label": "4",
+      "src": [
+       "SS-01|xyz-B2-(9)"
+      ],
+      "srcName": "SS-01 B2-(9)"
+     },
+     {
+      "id": "5",
+      "label": "5",
+      "src": [
+       "kk|hiroo:2024-1:shakai|2 問3"
+      ],
+      "srcName": "広尾学園 2024 大問2 問3"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "3ページ",
+    "qpage": 2,
+    "questions": [
+     {
+      "id": "6",
+      "label": "6",
+      "src": [
+       "kk|moshi:2026-09-27_so-shibushibu-1:shakai|2 問1あ"
+      ],
+      "srcName": "模試 2026-09-27 2 問1あ"
+     },
+     {
+      "id": "7",
+      "label": "7",
+      "src": [
+       "SS-04|xyz-A5-(16)"
+      ],
+      "srcName": "SS-04 A5-(16)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "4ページ",
+    "qpage": 3,
+    "questions": [
+     {
+      "id": "8",
+      "label": "8",
+      "src": [
+       "kk|moshi:2026-10-18_gohan-2:shakai|2 (1)2"
+      ],
+      "srcName": "模試 2026-10-18 2 (1)2"
+     },
+     {
+      "id": "9",
+      "label": "9",
+      "src": [
+       "kk|moshi:2026-10-18_gohan-2:shakai|2 (2)"
+      ],
+      "srcName": "模試 2026-10-18 2 (2)"
+     },
+     {
+      "id": "10",
+      "label": "10",
+      "src": [
+       "kk|hiroo:2023-1:shakai|2 問3"
+      ],
+      "srcName": "広尾学園 2023 大問2 問3"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "5ページ",
+    "qpage": 4,
+    "questions": [
+     {
+      "id": "11",
+      "label": "11",
+      "src": [
+       "kk|sfc:2025-1:shakai|3 問3"
+      ],
+      "srcName": "慶應湘南藤沢 2025 大問3 問3"
+     },
+     {
+      "id": "12",
+      "label": "12",
+      "src": [
+       "640-21|xyz-演習1-(1)D"
+      ],
+      "srcName": "640-21 演習1-(1)D"
+     },
+     {
+      "id": "13",
+      "label": "13",
+      "src": [
+       "640-21|xyz-演習1-(6)"
+      ],
+      "srcName": "640-21 演習1-(6)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "6ページ",
+    "qpage": 5,
+    "questions": [
+     {
+      "id": "14",
+      "label": "14",
+      "src": [
+       "kk|hiroo:2024-1:shakai|2 問2"
+      ],
+      "srcName": "広尾学園 2024 大問2 問2"
+     },
+     {
+      "id": "15",
+      "label": "15",
+      "src": [
+       "640-22|xyz-演習1-(3)"
+      ],
+      "srcName": "640-22 演習1-(3)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "7ページ",
+    "qpage": 6,
+    "questions": [
+     {
+      "id": "16",
+      "label": "16",
+      "src": [
+       "kk|moshi:2026-09-27_gohan-1:shakai|1 (3)1"
+      ],
+      "srcName": "模試 2026-09-27 1 (3)1"
+     },
+     {
+      "id": "17",
+      "label": "17",
+      "src": [
+       "kk|moshi:2026-09-27_so-shibushibu-1:shakai|2 問7"
+      ],
+      "srcName": "模試 2026-09-27 2 問7"
+     },
+     {
+      "id": "18",
+      "label": "18",
+      "src": [
+       "WS-25|xyz-A1-(3)1"
+      ],
+      "srcName": "WS-25 A1-(3)1"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "8ページ",
+    "qpage": 7,
+    "questions": [
+     {
+      "id": "19",
+      "label": "19",
+      "src": [
+       "SS-04|xyz-A5-(12)"
+      ],
+      "srcName": "SS-04 A5-(12)"
+     },
+     {
+      "id": "20",
+      "label": "20",
+      "src": [
+       "SS-04|xyz-A5-(13)"
+      ],
+      "srcName": "SS-04 A5-(13)"
+     },
+     {
+      "id": "21",
+      "label": "21",
+      "src": [
+       "SS-04|xyz-A5-(14)"
+      ],
+      "srcName": "SS-04 A5-(14)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "9ページ",
+    "qpage": 8,
+    "questions": [
+     {
+      "id": "22",
+      "label": "22",
+      "src": [
+       "SS-05|xyz-A2-(2)"
+      ],
+      "srcName": "SS-05 A2-(2)"
+     },
+     {
+      "id": "23",
+      "label": "23",
+      "src": [
+       "kk|moshi:2026-10-12_so-keiosfc-1:shakai|2 問2"
+      ],
+      "srcName": "模試 2026-10-12 2 問2"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "10ページ",
+    "qpage": 9,
+    "questions": [
+     {
+      "id": "24",
+      "label": "24",
+      "src": [
+       "kk|moshi:2026-10-12_so-keiosfc-1:shakai|3 問3"
+      ],
+      "srcName": "模試 2026-10-12 3 問3"
+     },
+     {
+      "id": "25",
+      "label": "25",
+      "src": [
+       "kk|moshi:2026-10-18_gohan-2:shakai|2 (3)1"
+      ],
+      "srcName": "模試 2026-10-18 2 (3)1"
+     },
+     {
+      "id": "26",
+      "label": "26",
+      "src": [
+       "640-27|xyz-演習2-(5)"
+      ],
+      "srcName": "640-27 演習2-(5)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "11ページ",
+    "qpage": 10,
+    "questions": [
+     {
+      "id": "27",
+      "label": "27",
+      "src": [
+       "WS-28|xyz-A3-2-(7)"
+      ],
+      "srcName": "WS-28 A3-2-(7)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "12ページ",
+    "qpage": 11,
+    "questions": [
+     {
+      "id": "28",
+      "label": "28",
+      "src": [
+       "640-29|xyz-演習2-(10)"
+      ],
+      "srcName": "640-29 演習2-(10)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "13ページ",
+    "qpage": 12,
+    "questions": [
+     {
+      "id": "29",
+      "label": "29",
+      "src": [
+       "WS-29|xyz-A3-1-(5)"
+      ],
+      "srcName": "WS-29 A3-1-(5)"
+     },
+     {
+      "id": "30",
+      "label": "30",
+      "src": [
+       "WS-29|xyz-A3-1-(6)"
+      ],
+      "srcName": "WS-29 A3-1-(6)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "14ページ",
+    "qpage": 13,
+    "questions": [
+     {
+      "id": "31",
+      "label": "31",
+      "src": [
+       "640-30|xyz-演習2-(4)"
+      ],
+      "srcName": "640-30 演習2-(4)"
+     },
+     {
+      "id": "32",
+      "label": "32",
+      "src": [
+       "640-30|xyz-演習2-(5)"
+      ],
+      "srcName": "640-30 演習2-(5)"
+     },
+     {
+      "id": "33",
+      "label": "33",
+      "src": [
+       "640-30|xyz-演習2-(6)"
+      ],
+      "srcName": "640-30 演習2-(6)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "15ページ",
+    "qpage": 14,
+    "questions": [
+     {
+      "id": "34",
+      "label": "34",
+      "src": [
+       "SS-08|xyz-A6-(4)"
+      ],
+      "srcName": "SS-08 A6-(4)"
+     },
+     {
+      "id": "35",
+      "label": "35",
+      "src": [
+       "640-31|xyz-演習2-(2)"
+      ],
+      "srcName": "640-31 演習2-(2)"
+     },
+     {
+      "id": "36",
+      "label": "36",
+      "src": [
+       "640-32|xyz-演習2-(2)②"
+      ],
+      "srcName": "640-32 演習2-(2)②"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "16ページ",
+    "qpage": 15,
+    "questions": [
+     {
+      "id": "37",
+      "label": "37",
+      "src": [
+       "SS-10|xyz-A9-(2)H"
+      ],
+      "srcName": "SS-10 A9-(2)H"
+     },
+     {
+      "id": "38",
+      "label": "38",
+      "src": [
+       "kk|moshi:2026-12-01_monthly-12:shakai|2 (1)"
+      ],
+      "srcName": "模試 2026-12-01 2 (1)"
+     },
+     {
+      "id": "39",
+      "label": "39",
+      "src": [
+       "kk|moshi:2026-12-01_monthly-12:shakai|2 (2)"
+      ],
+      "srcName": "模試 2026-12-01 2 (2)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "17ページ",
+    "qpage": 16,
+    "questions": [
+     {
+      "id": "40",
+      "label": "40",
+      "src": [
+       "640-33|xyz-演習2-(4)"
+      ],
+      "srcName": "640-33 演習2-(4)"
+     },
+     {
+      "id": "41",
+      "label": "41",
+      "src": [
+       "kk|moshi:2026-12-06_gohan-4:shakai|2 (3)2"
+      ],
+      "srcName": "模試 2026-12-06 2 (3)2"
+     },
+     {
+      "id": "42",
+      "label": "42",
+      "src": [
+       "WS-34|xyz-A2-2-(7)"
+      ],
+      "srcName": "WS-34 A2-2-(7)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "18ページ",
+    "qpage": 17,
+    "questions": [
+     {
+      "id": "43",
+      "label": "43",
+      "src": [
+       "SS-11|xyz-A2-(5)②"
+      ],
+      "srcName": "SS-11 A2-(5)②"
+     },
+     {
+      "id": "44",
+      "label": "44",
+      "src": [
+       "WS-34|xyz-A3-2-(10)"
+      ],
+      "srcName": "WS-34 A3-2-(10)"
+     }
+    ]
+   }
+  ],
+  "kaisetsu": "kaisetsu.html"
+ }
+}

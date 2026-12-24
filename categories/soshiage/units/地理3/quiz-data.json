@@ -1,0 +1,259 @@
+{
+ "id": "地理3",
+ "title": "農林水産業",
+ "category": "soshiage",
+ "pages": [],
+ "imageBase": "https://komaguchi-wq.github.io/shakai-daily-check-v2-images-02/soshiage/地理3/",
+ "xyz": {
+  "label": "総仕上げ問題",
+  "questionPages": [
+   "q_01.jpg",
+   "q_02.jpg",
+   "q_03.jpg",
+   "q_04.jpg",
+   "q_05.jpg",
+   "q_06.jpg",
+   "q_07.jpg",
+   "q_08.jpg",
+   "q_09.jpg",
+   "q_10.jpg",
+   "q_11.jpg"
+  ],
+  "answerPages": [
+   "a_01.jpg"
+  ],
+  "daimons": [
+   {
+    "id": "問",
+    "label": "1ページ",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "1",
+      "label": "1",
+      "src": [
+       "SS-02|xyz-ST1-(2)消費者"
+      ],
+      "srcName": "SS-02 ST1-(2)消費者"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "2ページ",
+    "qpage": 1,
+    "questions": [
+     {
+      "id": "2",
+      "label": "2",
+      "src": [
+       "SS-03|xyz-ST2-(1)"
+      ],
+      "srcName": "SS-03 ST2-(1)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "3ページ",
+    "qpage": 2,
+    "questions": [
+     {
+      "id": "3",
+      "label": "3",
+      "src": [
+       "SS-01|xyz-A2-(1)"
+      ],
+      "srcName": "SS-01 A2-(1)"
+     },
+     {
+      "id": "4",
+      "label": "4",
+      "src": [
+       "kk|hiroo:2024-1:shakai|1 問3"
+      ],
+      "srcName": "広尾学園 2024 大問1 問3"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "4ページ",
+    "qpage": 3,
+    "questions": [
+     {
+      "id": "5",
+      "label": "5",
+      "src": [
+       "SS-02|xyz-A3-(4)"
+      ],
+      "srcName": "SS-02 A3-(4)"
+     },
+     {
+      "id": "6",
+      "label": "6",
+      "src": [
+       "WS-24|xyz-A1-2-(3)4"
+      ],
+      "srcName": "WS-24 A1-2-(3)4"
+     },
+     {
+      "id": "7",
+      "label": "7",
+      "src": [
+       "WS-25|xyz-A4-(2)"
+      ],
+      "srcName": "WS-25 A4-(2)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "5ページ",
+    "qpage": 4,
+    "questions": [
+     {
+      "id": "8",
+      "label": "8",
+      "src": [
+       "640-28|xyz-演習1-(8)"
+      ],
+      "srcName": "640-28 演習1-(8)"
+     },
+     {
+      "id": "9",
+      "label": "9",
+      "src": [
+       "kk|ichikawa:2022-1:shakai|3 問5"
+      ],
+      "srcName": "市川 2022 大問3 問5"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "6ページ",
+    "qpage": 5,
+    "questions": [
+     {
+      "id": "10",
+      "label": "10",
+      "src": [
+       "kk|hiroo:2023-1:shakai|1 問4"
+      ],
+      "srcName": "広尾学園 2023 大問1 問4"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "7ページ",
+    "qpage": 6,
+    "questions": [
+     {
+      "id": "11",
+      "label": "11",
+      "src": [
+       "kk|hiroo:2023-1:shakai|1 問6"
+      ],
+      "srcName": "広尾学園 2023 大問1 問6",
+      "leadPage": 5
+     },
+     {
+      "id": "12",
+      "label": "12",
+      "src": [
+       "kk|hiroo:2023-1:shakai|1 問7"
+      ],
+      "srcName": "広尾学園 2023 大問1 問7"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "8ページ",
+    "qpage": 7,
+    "questions": [
+     {
+      "id": "13",
+      "label": "13",
+      "src": [
+       "kk|sfc:2024-1:shakai|2 問1"
+      ],
+      "srcName": "慶應湘南藤沢 2024 大問2 問1"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "9ページ",
+    "qpage": 8,
+    "questions": [
+     {
+      "id": "14",
+      "label": "14",
+      "src": [
+       "WS-33|xyz-A1-3-2(4)中国"
+      ],
+      "srcName": "WS-33 A1-3-2(4)中国"
+     },
+     {
+      "id": "15",
+      "label": "15",
+      "src": [
+       "WS-33|xyz-A1-3-2(4)アメリカ"
+      ],
+      "srcName": "WS-33 A1-3-2(4)アメリカ"
+     },
+     {
+      "id": "16",
+      "label": "16",
+      "src": [
+       "WS-33|xyz-A1-3-2(4)フランス"
+      ],
+      "srcName": "WS-33 A1-3-2(4)フランス"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "10ページ",
+    "qpage": 9,
+    "questions": [
+     {
+      "id": "17",
+      "label": "17",
+      "src": [
+       "WS-33|xyz-A2-(2)⑥"
+      ],
+      "srcName": "WS-33 A2-(2)⑥"
+     },
+     {
+      "id": "18",
+      "label": "18",
+      "src": [
+       "640-34|xyz-演習2-(5)"
+      ],
+      "srcName": "640-34 演習2-(5)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "11ページ",
+    "qpage": 10,
+    "questions": [
+     {
+      "id": "19",
+      "label": "19",
+      "src": [
+       "SS-11|xyz-ST1-(7)課題"
+      ],
+      "srcName": "SS-11 ST1-(7)課題"
+     }
+    ]
+   }
+  ],
+  "kaisetsu": "kaisetsu.html"
+ }
+}

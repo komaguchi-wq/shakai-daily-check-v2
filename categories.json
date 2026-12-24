@@ -18,6 +18,12 @@
     "description": "SS-XX 志望校別講座（Sunday Sapix特訓）"
   },
   {
+    "id": "soshiage",
+    "name": "総仕上げ問題",
+    "icon": "🏁",
+    "description": "前に×だった問題を分野ごとに集めた問題集（○×は、もとの問題と共通）"
+  },
+  {
     "id": "kaki-rensei",
     "name": "夏期集中志望校錬成特訓",
     "icon": "🔥",
