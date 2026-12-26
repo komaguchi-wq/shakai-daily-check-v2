@@ -1,0 +1,16 @@
+{
+ "unit": "歴史1",
+ "id": "soshiage-歴史1-20261225-kari",
+ "source": "20261225221252_001.pdf",
+ "created": "2026-12-25",
+ "retry": true,
+ "grades": {
+  "6": false,
+  "20": false,
+  "34": false,
+  "45": false,
+  "18": true,
+  "57": true,
+  "58": true
+ }
+}
