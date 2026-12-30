@@ -1,0 +1,166 @@
+{
+ "unitId": "正月時事特訓-01",
+ "title": "正月時事特訓01【政治・経済①②】",
+ "category": "ss-tokkun",
+ "imageBase": "https://komaguchi-wq.github.io/shakai-daily-check-v2-images-02/ss-tokkun/正月時事特訓-01/",
+ "pages": [],
+ "xyz": {
+  "label": "問題演習（時事問題）",
+  "questionPages": [
+   "q_01.jpg",
+   "q_02.jpg",
+   "q_03.jpg",
+   "q_04.jpg"
+  ],
+  "answerPages": [
+   "a_01.jpg",
+   "a_02.jpg"
+  ],
+  "daimons": [
+   {
+    "id": "語句",
+    "label": "語句記入問題（政治・経済① A〜O）",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "語句-A",
+      "label": "A",
+      "group": ""
+     },
+     {
+      "id": "語句-B",
+      "label": "B",
+      "group": ""
+     },
+     {
+      "id": "語句-C",
+      "label": "C",
+      "group": ""
+     },
+     {
+      "id": "語句-D",
+      "label": "D",
+      "group": ""
+     },
+     {
+      "id": "語句-E",
+      "label": "E",
+      "group": ""
+     },
+     {
+      "id": "語句-F",
+      "label": "F",
+      "group": ""
+     },
+     {
+      "id": "語句-G",
+      "label": "G",
+      "group": ""
+     },
+     {
+      "id": "語句-H",
+      "label": "H",
+      "group": ""
+     },
+     {
+      "id": "語句-I",
+      "label": "I",
+      "group": ""
+     },
+     {
+      "id": "語句-J",
+      "label": "J",
+      "group": ""
+     },
+     {
+      "id": "語句-K",
+      "label": "K",
+      "group": ""
+     },
+     {
+      "id": "語句-L",
+      "label": "L",
+      "group": ""
+     },
+     {
+      "id": "語句-M",
+      "label": "M",
+      "group": ""
+     },
+     {
+      "id": "語句-N",
+      "label": "N",
+      "group": ""
+     },
+     {
+      "id": "語句-O",
+      "label": "O",
+      "group": ""
+     }
+    ]
+   },
+   {
+    "id": "選択記述",
+    "label": "記号選択問題・記述問題・リード文をもとにした問題（政治・経済①②）",
+    "qpage": 1,
+    "questions": [
+     {
+      "id": "選択記述-(1)",
+      "label": "(1)",
+      "group": ""
+     },
+     {
+      "id": "選択記述-(2)",
+      "label": "(2)",
+      "group": ""
+     },
+     {
+      "id": "選択記述-(3)",
+      "label": "(3)",
+      "group": ""
+     },
+     {
+      "id": "選択記述-(4)1",
+      "label": "(4)1",
+      "group": "(4)"
+     },
+     {
+      "id": "選択記述-(4)2",
+      "label": "(4)2",
+      "group": "(4)"
+     },
+     {
+      "id": "選択記述-(4)3",
+      "label": "(4)3",
+      "group": "(4)"
+     },
+     {
+      "id": "選択記述-(4)4",
+      "label": "(4)4",
+      "group": "(4)"
+     },
+     {
+      "id": "選択記述-(4)5",
+      "label": "(4)5",
+      "group": "(4)"
+     },
+     {
+      "id": "選択記述-(4)6",
+      "label": "(4)6",
+      "group": "(4)"
+     },
+     {
+      "id": "選択記述-(5)1",
+      "label": "(5)1",
+      "group": "(5)"
+     },
+     {
+      "id": "選択記述-(5)2",
+      "label": "(5)2",
+      "group": "(5)"
+     }
+    ]
+   }
+  ]
+ }
+}
