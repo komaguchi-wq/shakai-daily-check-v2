@@ -1252,5 +1252,53 @@
     "totalRegions": 0,
     "sectionRegions": {},
     "xyzCount": 46
+  },
+  {
+    "id": "F64-01",
+    "title": "冬期講習01　入試実戦演習・重要テーマ〈産業・経済・社会史／アジアとの外交史〉・記述問題",
+    "subject": "6年社会 冬期講習 Winter SapiX",
+    "pageCount": 1,
+    "totalRegions": 0,
+    "sectionRegions": {},
+    "sectionPages": {},
+    "xyzCount": 162,
+    "pageRegionCounts": {},
+    "xyzPrimary": true
+  },
+  {
+    "id": "F64-02",
+    "title": "冬期講習02　入試実戦演習・重要テーマ〈日本の近・現代史〉・記述問題",
+    "subject": "6年社会 冬期講習 Winter SapiX",
+    "pageCount": 1,
+    "totalRegions": 0,
+    "sectionRegions": {},
+    "sectionPages": {},
+    "xyzCount": 135,
+    "pageRegionCounts": {},
+    "xyzPrimary": true
+  },
+  {
+    "id": "F64-03",
+    "title": "冬期講習03　入試実戦演習・重要テーマ〈地理統計 国土・第1次産業〉・記述問題",
+    "subject": "6年社会 冬期講習 Winter SapiX",
+    "pageCount": 1,
+    "totalRegions": 0,
+    "sectionRegions": {},
+    "sectionPages": {},
+    "xyzCount": 185,
+    "pageRegionCounts": {},
+    "xyzPrimary": true
+  },
+  {
+    "id": "F64-04",
+    "title": "冬期講習04　入試実戦演習・重要テーマ〈地理統計 第2次産業・交通・貿易〉・記述問題",
+    "subject": "6年社会 冬期講習 Winter SapiX",
+    "pageCount": 1,
+    "totalRegions": 0,
+    "sectionRegions": {},
+    "sectionPages": {},
+    "xyzCount": 169,
+    "pageRegionCounts": {},
+    "xyzPrimary": true
   }
 ]

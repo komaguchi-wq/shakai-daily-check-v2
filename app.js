@@ -2047,7 +2047,7 @@ const TEST_BLOCK_META = {
 };
 
 // ★2026-11-25 xyz.parts（quiz-data.json）: 1つの xyz ブロックを複数のカードに分けて見せる（640-21〜 入試問題演習／◯◯のまとめ）。
-//   parts: [{id, label, icon?, daimons:[大問id…], answerPages:[解答ページのファイル名…]}]（作成・点検は scripts/shakai_xyz_parts.py）
+//   parts: [{id, label, icon?, daimons:[大問id…], questionPages?:[問題ページのファイル名…], answerPages:[解答ページのファイル名…]}]（作成・点検は scripts/shakai_xyz_parts.py）
 //   データ（小問id・記録キー xyz-…・ページの添字・qpos.json・kaisetsu.html）は xyz のまま変えない。
 //   カードごとの派生ブロックは「見せる大問・ページ」をしぼるだけ（_showQ/_showA）＝過去の○×・同期・印刷束の道具に影響しない。
 //   どの part にも入らない大問があるときは分けない（従来の1カード）
@@ -2060,7 +2060,8 @@ function buildXyzPartBlocks(xyz) {
     daimons.forEach(dm => covered.add(dm.id));
     return Object.assign({}, xyz, {
       label: p.label, daimons, _partId: p.id, _parentKey: "xyz", _icon: p.icon || "✏️", _dmIds: ids,
-      _showQ: new Set(daimons.map(dm => dm.qpage)),
+      // ★2026-12-30 part.questionPages（ファイル名）: 大問が何ページにもわたるとき・白紙の解答用紙など、大問の先頭ページ以外も見せる（F64 冬期講習）
+      _showQ: new Set(daimons.map(dm => dm.qpage).concat((p.questionPages || []).map(f => xyz.questionPages.indexOf(f)).filter(i => i >= 0))),
       _showA: new Set((p.answerPages || []).map(f => xyz.answerPages.indexOf(f)).filter(i => i >= 0)),
     });
   });
